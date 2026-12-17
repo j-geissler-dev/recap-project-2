@@ -11,7 +11,33 @@
     <header>
       <h1>Quiz App</h1>
     </header>
-    <main></main>
+    <main>
+      <form class="form">
+        <label for="userQuestion" class="form__label">Your question</label>
+        <textarea
+          id="userQuestion"
+          class="form__text"
+          name="question"
+          placeholder="Type your question here..."
+        ></textarea>
+        <label for="userAnswer" class="form__label">Your answer</label>
+        <textarea
+          id="userAnswer"
+          class="form__text"
+          name="answer"
+          placeholder="Type your answer here..."
+        ></textarea>
+        <label for="userTag" class="form__label">Tag</label>
+        <input
+          id="userTag"
+          class="form__text"
+          name="tag"
+          type="text"
+          placeholder="Type your tag here..."
+        />
+        <button class="form__button" type="submit">Submit</button>
+      </form>
+    </main>
     <footer class="footer">
       <a href="index.html" class="footer__link">
         <img class="footer__icon" src="./assets/home.png" alt="home" />
