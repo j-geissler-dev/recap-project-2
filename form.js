@@ -25,4 +25,9 @@ form.addEventListener("submit", (event) => {
 
   datenIcon.src = "./assets/bookmark.png";
   datenIcon.alt = "bookmark";
+
+  datenTitle.textContent = daten.question;
+  datenButton.textContent = "show answer";
+  datenAnswer.textContent = daten.answer;
+  datenTag.textContent = `#${daten.tag}`;
 });
