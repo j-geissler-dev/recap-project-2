@@ -43,3 +43,8 @@ form.addEventListener("submit", (event) => {
   main.append(datenCard);
   form.reset();
 });
+
+const questionInput = document.querySelector("#userQuestion");
+const answerInput = document.querySelector("#userAnswer");
+const questionCounter = document.querySelector("#charactersQuestion");
+const answerCounter = document.querySelector("#charactersAnswer");
