@@ -48,3 +48,13 @@ const questionInput = document.querySelector("#userQuestion");
 const answerInput = document.querySelector("#userAnswer");
 const questionCounter = document.querySelector("#charactersQuestion");
 const answerCounter = document.querySelector("#charactersAnswer");
+
+function characterCounterFunction(input, counter) {
+  input.addEventListener("input", () => {
+    const charactersLeft = 150 - input.value.length;
+    counter.textContent = `${charactersLeft} characters left`;
+  });
+}
+
+characterCounterFunction(questionInput, questionCounter);
+characterCounterFunction(answerInput, answerCounter);
