@@ -1,4 +1,5 @@
 const form = document.querySelector(".form");
+const main = document.querySelector("main");
 
 form.addEventListener("submit", (event) => {
   event.preventDefault();
@@ -30,4 +31,15 @@ form.addEventListener("submit", (event) => {
   datenButton.textContent = "show answer";
   datenAnswer.textContent = daten.answer;
   datenTag.textContent = `#${daten.tag}`;
+
+  datenTagContainer.append(datenTag);
+  datenCard.append(
+    datenIcon,
+    datenTitle,
+    datenButton,
+    datenAnswer,
+    datenTagContainer,
+  );
+  main.append(datenCard);
+  form.reset();
 });
