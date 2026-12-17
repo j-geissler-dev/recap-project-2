@@ -6,4 +6,23 @@ form.addEventListener("submit", (event) => {
   const formData = new FormData(form);
   const daten = Object.fromEntries(formData.entries());
   console.log(daten);
+
+  const datenCard = document.createElement("section");
+  const datenIcon = document.createElement("img");
+  const datenTitle = document.createElement("h2");
+  const datenButton = document.createElement("button");
+  const datenAnswer = document.createElement("p");
+  const datenTagContainer = document.createElement("div");
+  const datenTag = document.createElement("div");
+
+  datenCard.classList.add("question-card");
+  datenIcon.classList.add("question-card__icon");
+  datenTitle.classList.add("question-card__title");
+  datenButton.classList.add("question-card__button");
+  datenAnswer.classList.add("question-card__answer", "hidden");
+  datenTagContainer.classList.add("question-card__tags");
+  datenTag.classList.add("question-card__tag");
+
+  datenIcon.src = "./assets/bookmark.png";
+  datenIcon.alt = "bookmark";
 });
