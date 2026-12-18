@@ -42,6 +42,16 @@ form.addEventListener("submit", (event) => {
   );
   main.append(datenCard);
   form.reset();
+
+  datenIcon.addEventListener("click", () => {
+    datenIcon.classList.toggle("question-card__icon--active");
+
+    if (datenIcon.classList.contains("question-card__icon--active")) {
+      datenIcon.src = "./assets/bookmark_filled.png";
+    } else {
+      datenIcon.src = "./assets/bookmark.png";
+    }
+  });
 });
 
 const questionInput = document.querySelector("#userQuestion");
