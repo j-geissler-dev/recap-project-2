@@ -56,7 +56,7 @@ footer {
   position: fixed;
   width: 100%;
   z-index: 1;
-  background-color: rgba(255, 255, 255, 0.8);
+  background-color: darkgrey;
   backdrop-filter: blur(12px);
   -webkit-backdrop-filter: blur(12px);
 }
@@ -76,7 +76,7 @@ main {
 
 section {
   position: relative;
-  background-color: var(--surface-color);
+  background-color: lightgrey;
   padding: 24px;
   border: 1px solid var(--border-color);
   border-radius: var(--radius-md);
