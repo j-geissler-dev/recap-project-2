@@ -52,6 +52,16 @@ form.addEventListener("submit", (event) => {
       datenIcon.src = "./assets/bookmark.png";
     }
   });
+
+  datenButton.addEventListener("click", () => {
+    datenAnswer.classList.toggle("hidden");
+
+    if (datenAnswer.classList.contains("hidden")) {
+      datenButton.textContent = "show answer";
+    } else {
+      datenButton.textContent = "hide answer";
+    }
+  });
 });
 
 const questionInput = document.querySelector("#userQuestion");
