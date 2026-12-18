@@ -42,6 +42,8 @@ form.addEventListener("submit", (event) => {
   );
   main.append(datenCard);
   form.reset();
+  questionCounter.textContent = "150 characters left";
+  answerCounter.textContent = "150 characters left";
 
   datenIcon.addEventListener("click", () => {
     datenIcon.classList.toggle("question-card__icon--active");
