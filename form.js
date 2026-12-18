@@ -42,6 +42,28 @@ form.addEventListener("submit", (event) => {
   );
   main.append(datenCard);
   form.reset();
+  questionCounter.textContent = "150 characters left";
+  answerCounter.textContent = "150 characters left";
+
+  datenIcon.addEventListener("click", () => {
+    datenIcon.classList.toggle("question-card__icon--active");
+
+    if (datenIcon.classList.contains("question-card__icon--active")) {
+      datenIcon.src = "./assets/bookmark_filled.png";
+    } else {
+      datenIcon.src = "./assets/bookmark.png";
+    }
+  });
+
+  datenButton.addEventListener("click", () => {
+    datenAnswer.classList.toggle("hidden");
+
+    if (datenAnswer.classList.contains("hidden")) {
+      datenButton.textContent = "show answer";
+    } else {
+      datenButton.textContent = "hide answer";
+    }
+  });
 });
 
 const questionInput = document.querySelector("#userQuestion");
